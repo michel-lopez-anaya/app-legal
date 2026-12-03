@@ -1,0 +1,88 @@
+/* Style commun à toutes les pages du site */
+
+:root {
+  --couleur-texte: #1f2328;
+  --couleur-fond: #ffffff;
+  --couleur-accent: #0b5cad;
+  --couleur-bordure: #d0d7de;
+  --largeur-max: 760px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  line-height: 1.6;
+  color: var(--couleur-texte);
+  background: var(--couleur-fond);
+}
+
+header,
+main,
+footer {
+  max-width: var(--largeur-max);
+  margin: 0 auto;
+  padding: 1.5rem 1rem;
+}
+
+header {
+  border-bottom: 1px solid var(--couleur-bordure);
+}
+
+header h1 {
+  margin: 0;
+  font-size: 1.8rem;
+}
+
+header p {
+  margin: 0.25rem 0 0;
+  color: #57606a;
+}
+
+a {
+  color: var(--couleur-accent);
+}
+
+footer {
+  border-top: 1px solid var(--couleur-bordure);
+  font-size: 0.9rem;
+  color: #57606a;
+}
+
+/* Liste de cartes (applications ou documents) */
+.cartes {
+  list-style: none;
+  padding: 0;
+}
+
+.cartes li {
+  border: 1px solid var(--couleur-bordure);
+  border-radius: 8px;
+  padding: 1rem;
+  margin-bottom: 0.75rem;
+}
+
+.cartes li a {
+  font-weight: 600;
+  font-size: 1.1rem;
+}
+
+.cartes li p {
+  margin: 0.25rem 0 0;
+  color: #57606a;
+}
+
+.avertissement {
+  border-left: 4px solid #d29922;
+  background: #fff8e1;
+  padding: 0.75rem 1rem;
+  margin: 1rem 0;
+}
+
+.date-maj {
+  color: #57606a;
+  font-size: 0.9rem;
+}

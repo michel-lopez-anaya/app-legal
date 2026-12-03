@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Documents légaux – Michel LOPEZ</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header>
+    <h1>Documents légaux</h1>
+    <p>Applications Android de Michel LOPEZ</p>
+  </header>
+
+  <main>
+    <h2>Applications</h2>
+    <ul id="liste-apps" class="cartes">
+      <li>Chargement…</li>
+    </ul>
+  </main>
+
+  <footer>
+    <p>Contenu sous licence <a href="LICENSE.md">CC BY 4.0</a>. Copyright © 2026 Michel LOPEZ.</p>
+  </footer>
+
+  <script>
+    // Charge la liste des applications depuis apps.json et l'affiche.
+    fetch('apps.json')
+      .then(function (reponse) { return reponse.json(); })
+      .then(function (apps) {
+        var liste = document.getElementById('liste-apps');
+        liste.innerHTML = '';
+        apps.forEach(function (app) {
+          var li = document.createElement('li');
+          var lien = document.createElement('a');
+          lien.href = app.id + '/';
+          lien.textContent = app.nom;
+          var description = document.createElement('p');
+          description.textContent = app.description;
+          li.appendChild(lien);
+          li.appendChild(description);
+          liste.appendChild(li);
+        });
+      })
+      .catch(function () {
+        document.getElementById('liste-apps').textContent =
+          'Impossible de charger la liste des applications.';
+      });
+  </script>
+</body>
+</html>

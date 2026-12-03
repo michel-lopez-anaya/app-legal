@@ -1,6 +1,6 @@
 # Ajouter une application au site
 
-Ce guide explique comment ajouter les documents légaux d'une nouvelle application. Il prend pour exemple la Calculatrice, située dans le dossier `calculatrice/`.
+Ce guide explique comment ajouter les documents légaux d'une nouvelle application. Il prend pour modèle Simple Jeu Du Pendu, situé dans le dossier `simple-jeu-du-pendu/`.
 
 ## 1. Créer le dossier de l'application
 
@@ -14,14 +14,14 @@ mon-app/
   mentions-legales.html
 ```
 
-Copiez le dossier `calculatrice/` comme point de départ, puis adaptez le contenu.
+Copiez le dossier `simple-jeu-du-pendu/` comme point de départ, puis adaptez le contenu.
 
 ## 2. Adapter chaque page
 
 Dans chaque fichier HTML :
 
 - Remplacez le titre (`<title>`) et le `<h1>` par le nom de l'application.
-- Rédigez le contenu juridique propre à l'application. Les textes de la Calculatrice sont fictifs et ne doivent pas être réutilisés tels quels.
+- Rédigez le contenu juridique propre à l'application. Les textes de Simple Jeu Du Pendu décrivent cette application seule (données, autorisations, licences) et ne doivent pas être réutilisés tels quels.
 - Mettez à jour la date de « Dernière mise à jour ».
 - Supprimez le bloc `avertissement` une fois le contenu réel en place.
 
@@ -75,4 +75,3 @@ Ces URLs sont celles à renseigner dans la Google Play Console.
 ## Points d'attention
 
 - **Ne changez plus le nom du dossier** une fois l'URL donnée à Google Play : elle ne fonctionnerait plus.
-- Supprimez l'application d'exemple `calculatrice/` et son entrée dans `apps.json` avant la mise en ligne définitive, si vous ne voulez pas l'afficher publiquement.

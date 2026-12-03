@@ -1,10 +1,5 @@
 [
   {
-    "id": "calculatrice",
-    "nom": "Calculatrice (exemple fictif)",
-    "description": "Application fictive servant d'exemple. Documents : politique de confidentialité, conditions d'utilisation, mentions légales."
-  },
-  {
     "id": "simple-jeu-du-pendu",
     "nom": "Simple Jeu Du Pendu",
     "description": "Le jeu du pendu en français, en solo, hors connexion, sans publicité. Documents : politique de confidentialité, conditions d'utilisation, mentions légales."

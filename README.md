@@ -17,7 +17,7 @@ Le site est accessible à l'adresse :
 index.html            Page d'accueil (liste les applications)
 apps.json             Liste des applications affichées sur la page d'accueil
 assets/style.css      Style commun à toutes les pages
-calculatrice/         Dossier d'une application (exemple fictif)
+simple-jeu-du-pendu/  Dossier d'une application
   index.html          Page de l'application, liste ses documents
   politique-de-confidentialite.html
   conditions-utilisation.html

@@ -32,3 +32,5 @@ Voir le guide pas à pas : [docs/ajouter-une-application.md](docs/ajouter-une-ap
 ## Licence
 
 Les documents de ce dépôt sont publiés sous la licence [Creative Commons Attribution 4.0 International (CC BY 4.0)](LICENSE.md). Voir le fichier [LICENSE.md](LICENSE.md) pour le texte complet.
+
+Exception : les données du dossier [donnees-open-food-facts/](donnees-open-food-facts/), dérivées d’Open Food Facts, sont publiées sous [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/).

@@ -1,0 +1,69 @@
+Sous-ensemble Open Food Facts — jeu de données embarqué du prototype Snake
+================================================================================
+
+Ce fichier accompagne `open-food-facts-sous-ensemble.json` et doit rester à
+côté de lui dans le livrable (document d'architecture, AD-13 ; registre des
+risques, RSK-04).
+
+Origine des données
+-------------------
+Les données nutritionnelles utilisées par Snake proviennent d'Open Food Facts
+(https://world.openfoodfacts.org), base de données collaborative publiée sous
+licence ODbL v1.0 (Open Database License).
+
+STATUT DANS CE PROTOTYPE (itération C1, 2026-11-13)
+---------------------------------------------------
+Depuis l'activité 14 de C1, `open-food-facts-sous-ensemble.json` **est un
+extrait réellement téléchargé** depuis le service de recherche officiel
+d'Open Food Facts (https://search.openfoodfacts.org) : 2 000 aliments,
+extraction du 2026-11-13, générée par `src/tool/generer_extrait_off.py`. Les
+filtres appliqués (bornes de kcal, longueur des noms, déduplication) et le
+nombre de requêtes sont décrits dans `open-food-facts-sous-ensemble.meta.json`,
+à côté de ce fichier.
+
+Les valeurs de kcal sont celles **déclarées par les contributeurs** d'Open Food
+Facts. Elles ne sont pas vérifiées par le projet : la base contient des erreurs
+de saisie, des noms en langue étrangère et des fautes. C'est une donnée réelle,
+pas une donnée propre.
+
+Le jeu de 25 aliments saisis à la main (E1) a été retiré : il ne servait qu'à
+faire tourner le prototype.
+
+CE QUI EST DÛ — DÉCISION PRISE (V-012, prérequis P3)
+----------------------------------------------------
+L'humain a décidé que le sous-ensemble embarqué **sera publié comme base
+dérivée** sous ODbL (obligation L-3 de `A303`). Trois obligations en découlent,
+vérifiées le 2026-11-13 sur le texte officiel
+(https://opendatacommons.org/licenses/odbl/1-0/) :
+
+1. **Attribution** : mention d'Open Food Facts et de la licence ODbL, avec un
+   lien vers la base d'origine — portée par l'écran « À propos / Licences »
+   (activité 15 ter).
+2. **Partage à l'identique** : toute base dérivée diffusée reste sous ODbL.
+   La publication du sous-ensemble est donc une obligation, pas une option.
+3. **Notice associée** : le texte de licence accompagne les données diffusées —
+   c'est le rôle de ce fichier.
+
+PUBLICATION — FAITE LE 2026-11-13 (activité 14 de T1)
+----------------------------------------------------
+Le sous-ensemble est **publié** avec ce fichier, ses métadonnées et ce texte de
+licence, à l'adresse :
+
+    https://sites.google.com/view/nemangezpaslesnake/accueil
+
+Les trois obligations ODbL sont honorées :
+
+1. **Attribution** — écran « À propos / Licences » dans l'application (source,
+   licence, adresse) **et** mention en tête du dossier publié ;
+2. **Partage à l'identique** — le dossier publié contient les données, ce texte
+   de licence et une note de partage qui dit explicitement que toute version
+   modifiée reste sous ODbL ;
+3. **Notice associée** — ce fichier accompagne les données, il ne les quitte pas.
+
+L'obligation L-3 est donc satisfaite, et le critère de fin n° 3 de `A601` §6
+tombe.
+
+Textes de référence :
+- licence ODbL v1.0 : https://opendatacommons.org/licenses/odbl/1-0/
+- conditions d'utilisation d'Open Food Facts : https://world.openfoodfacts.org/terms-of-use
+

@@ -4,7 +4,7 @@
 pour satisfaire l'obligation de **partage à l'identique** (licence ODbL,
 article 4.4 ; décision `V-012`, obligation L-3 de `A303`).
 
-Publication : <https://sites.google.com/view/nemangezpaslesnake/accueil>
+Publication : <https://michel-lopez-anaya.github.io/app-legal/donnees-open-food-facts/>
 
 ## Ce que contient ce dossier
 

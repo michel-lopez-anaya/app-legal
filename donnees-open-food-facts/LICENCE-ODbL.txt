@@ -44,12 +44,12 @@ vérifiées le 2026-11-13 sur le texte officiel
 3. **Notice associée** : le texte de licence accompagne les données diffusées —
    c'est le rôle de ce fichier.
 
-PUBLICATION — FAITE LE 2026-11-13 (activité 14 de T1)
+PUBLICATION
 ----------------------------------------------------
 Le sous-ensemble est **publié** avec ce fichier, ses métadonnées et ce texte de
 licence, à l'adresse :
 
-    https://sites.google.com/view/nemangezpaslesnake/accueil
+    https://michel-lopez-anaya.github.io/app-legal/donnees-open-food-facts/
 
 Les trois obligations ODbL sont honorées :
 

@@ -18,7 +18,9 @@ index.html            Page d'accueil (liste les applications)
 apps.json             Liste des applications affichées sur la page d'accueil
 assets/style.css      Style commun à toutes les pages
 simple-jeu-du-pendu/  Dossier d'une application
-  index.html          Page de l'application, liste ses documents
+  index.html          Fiche de l'application, liens vers le manuel et les documents
+  manuel-utilisateur.html
+  images/             Icône et captures d'écran
   politique-de-confidentialite.html
   conditions-utilisation.html
   mentions-legales.html

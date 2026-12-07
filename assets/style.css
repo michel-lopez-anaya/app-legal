@@ -86,3 +86,28 @@ footer {
   color: #57606a;
   font-size: 0.9rem;
 }
+
+/* Fiche et manuel d'une application */
+.icone-app {
+  width: 96px;
+  height: 96px;
+}
+
+.captures {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.captures figure {
+  margin: 0;
+  flex: 1 1 200px;
+  max-width: 260px;
+}
+
+.captures img {
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--couleur-bordure);
+  border-radius: 8px;
+}
